@@ -1,0 +1,31 @@
+{
+  "products": [
+    {
+      "code": "10",
+      "title": "Lorem title",
+      "manufacturer": "Manufacturer Name",
+      "description": "Description Description Description Description Description",
+      "price": 10,
+      "stock": 100
+    },
+    {
+      "code": "20",
+      "title": "Lorem Lorem",
+      "manufacturer": "Manufacturer Name 2",
+      "description": "Lorem Lorem Lorem Lorem Lorem Lorem",
+      "price": 20,
+      "stock": 200
+    },
+    {
+      "code": "300",
+      "title": "Lorem Lorem Lorem",
+      "manufacturer": "Manufacturer Name 3",
+      "description": "Lorem Lorem Lorem Lorem Lorem Lorem Lorem Lorem",
+      "price": 300,
+      "stock": 300
+    }
+  ],
+  "totalPages": 0,
+  "currentPage": 1,
+  "totalProducts": 0
+}
