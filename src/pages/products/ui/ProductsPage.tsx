@@ -8,10 +8,18 @@ import {Loading, ErrorMessage} from '../../../shared/ui/index'
 import {MainLayout} from '../../../widgets/index'
 
 export const ProductsPage: React.FC = observer(() => {
-  const {loading, error, searchParams} = productsStore
+  const {loading, error, searchParams, initialized} = productsStore
 
   useEffect(() => {
-    productsStore.searchProducts()
+    if (!initialized) {
+      productsStore.initialize()
+    }
+  }, [initialized])
+
+  useEffect(() => {
+    if (initialized) {
+      productsStore.searchProducts()
+    }
   }, [searchParams.page, searchParams.pageSize, searchParams.query])
 
   const handleSearch = (query: string) => {

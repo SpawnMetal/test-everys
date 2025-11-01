@@ -23,6 +23,30 @@
       "description": "Lorem Lorem Lorem Lorem Lorem Lorem Lorem Lorem",
       "price": 300,
       "stock": 300
+    },
+    {
+      "code": "40",
+      "title": "Test Product",
+      "manufacturer": "Test Manufacturer",
+      "description": "Test description for search testing",
+      "price": 40,
+      "stock": 400
+    },
+    {
+      "code": "50",
+      "title": "Another Product",
+      "manufacturer": "Another Manufacturer",
+      "description": "Another description for testing search functionality",
+      "price": 50,
+      "stock": 500
+    },
+    {
+      "code": "60",
+      "title": "Special Item",
+      "manufacturer": "Special Company",
+      "description": "Special item description with unique features",
+      "price": 60,
+      "stock": 600
     }
   ],
   "totalPages": 0,
